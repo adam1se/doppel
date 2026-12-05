@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470">
+  <rect width="860" height="470" rx="10" fill="#1e1e2e"/>
+  <rect width="860" height="34" rx="10" fill="#313244"/>
+  <rect y="24" width="860" height="10" fill="#313244"/>
+  <circle cx="20" cy="17" r="6" fill="#f38ba8"/>
+  <circle cx="40" cy="17" r="6" fill="#f9e2af"/>
+  <circle cx="60" cy="17" r="6" fill="#a6e3a1"/>
+  <text x="430" y="22" font-family="Consolas, monospace" font-size="13" fill="#cdd6f4" text-anchor="middle">doppel — find duplicate files</text>
+  <g font-family="Consolas, monospace" font-size="14" fill="#cdd6f4">
+    <text x="16" y="60"><tspan fill="#a6e3a1">$</tspan> doppel . --dry-run</text>
+    <text x="16" y="88" fill="#89b4fa">Group 1 — 293.0 KiB each, SHA-256 0e5b2690acb07c4d8ca33a451d5e3310a4…</text>
+    <text x="16" y="110">  .\photos\backup\img_001_copy.jpg</text>
+    <text x="16" y="132">  .\photos\img_001.jpg</text>
+    <text x="16" y="154">  .\photos\img_001_dup.jpg</text>
+    <text x="16" y="184" fill="#89b4fa">Group 2 — 146.5 KiB each, SHA-256 f600cfc3bc2ad29d20f9c7f5eb9d2ef26837…</text>
+    <text x="16" y="206">  .\docs\report.pdf</text>
+    <text x="16" y="228">  .\docs\report_final.pdf</text>
+    <text x="16" y="258" fill="#f9e2af">Checked 6 files, hashed 5. Found 2 duplicate groups (3 redundant files).</text>
+    <text x="16" y="280" fill="#f9e2af">Reclaimable: 732.4 KiB.</text>
+    <text x="16" y="310" fill="#f38ba8">[dry-run] would delete: .\photos\backup\img_001_copy.jpg</text>
+    <text x="16" y="332" fill="#f38ba8">[dry-run] would delete: .\photos\img_001_dup.jpg</text>
+    <text x="16" y="354" fill="#f38ba8">[dry-run] would delete: .\docs\report_final.pdf</text>
+    <text x="16" y="384" fill="#a6e3a1">Would delete 3 files, reclaiming 732.4 KiB.</text>
+    <text x="16" y="424"><tspan fill="#a6e3a1">$</tspan> <tspan fill="#6c7086">▊</tspan></text>
+  </g>
+</svg>
